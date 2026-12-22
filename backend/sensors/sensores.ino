@@ -4,8 +4,8 @@
 /* =========================
    🔌 CONFIG WIFI / MQTT
    ========================= */
-const char* ssid       = "iPhone de Hugo";
-const char* password   = "pepeh2014";
+const char* ssid       = "YOUR_WIFI_NAME";
+const char* password   = "YOUR_WIFI_PASSWORD";
 const char* mqttServer = "broker.mqtt.cool";
 const int   mqttPort   = 1883;
 
